@@ -10,8 +10,7 @@ const productsData = {
       name: "MSE63",
       description:
         "Non-insulated sliding system for warm climates and indoor applications",
-      image:
-        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MSE63!.jpg",
       specs: "Max weight: 100kg • Glass: 4-8mm • Economy series",
     },
     {
@@ -19,8 +18,7 @@ const productsData = {
       name: "MSE22",
       description:
         "Minimalistic sliding system with 2-, 3- to 4-rail solutions for aesthetic applications",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS22outer.jpg",
       specs: "Max weight: 100kg • Glass: 4-8mm • Minimalistic design",
     },
   ],
@@ -30,8 +28,7 @@ const productsData = {
       name: "MS20",
       description:
         "SLIM sliding system with minimalistic design offering 2-, 3- to 4-rail solutions",
-      image:
-        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS20outer.jpg",
       specs: "Max weight: 200kg • Glass: 5-24mm • Up to 4-rail solutions",
     },
     {
@@ -39,8 +36,7 @@ const productsData = {
       name: "MS27",
       description:
         "GULF SLIM sliding system with 2 and 3-rail solutions, optimized for Gulf climate applications",
-      image:
-        "https://images.unsplash.com/photo-1628592102751-ba83b0314276?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS27outer.jpg",
       specs: "Max weight: 200kg • Glass: 5-24mm • Gulf climate optimized",
     },
     {
@@ -48,8 +44,7 @@ const productsData = {
       name: "MS40",
       description:
         "Robust sliding system with monorail option and enhanced interlocking for warm climates",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS40outer.jpg",
       specs: "Max weight: 200kg • Glass: 5-24mm • Monorail depth: 101mm",
     },
     {
@@ -57,8 +52,7 @@ const productsData = {
       name: "MS40 Monorail",
       description:
         "Specialized monorail sliding system with 101mm depth for enhanced structural performance",
-      image:
-        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS40 Monorailouter.jpg",
       specs: "Max weight: 200kg • Glass: 5-24mm • Monorail depth: 101mm",
     },
     {
@@ -66,8 +60,7 @@ const productsData = {
       name: "MS27 Gulf System",
       description:
         "GULF SLIM sliding system specifically designed for hot climates with enhanced durability",
-      image:
-        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/GULF SLIM MS27outer.jpg",
       specs: "Max weight: 200kg • Glass: 5-24mm • Gulf climate optimized",
     },
     {
@@ -75,8 +68,7 @@ const productsData = {
       name: "MS50 Vertical Sliding",
       description:
         "Heavy-duty vertical sliding system for large openings with superior insulation and performance",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS50 Vertical Slidingouter.jpg",
       specs: "Max weight: 600kg • Glass: 5-30mm • Large span capability",
     },
   ],
@@ -86,8 +78,7 @@ const productsData = {
       name: "MS11",
       description:
         "LA VISTA ultra-slim sliding system with large transparent surfaces and minimal sightlines",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms11outer.jpg",
       specs: "Max weight: 300kg • Glass: 5-30mm • Ultra-slim 31mm frame",
     },
     {
@@ -95,8 +86,7 @@ const productsData = {
       name: "MS18",
       description:
         "PREMIUM SLIM sliding system with ultimate performance and large transparent surfaces",
-      image:
-        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms18outer.jpg",
       specs: "Max weight: 500kg • Glass: 5-30mm • Height up to 4500mm",
     },
     {
@@ -104,8 +94,7 @@ const productsData = {
       name: "MS22 Minimal",
       description:
         "PREMIUM MINIMAL sliding system with minimalist panoramic design and narrowest visible profile",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MS22 Minimal outer.jpg",
       specs: "Max weight: 300kg • Glass: 5-34mm • 29mm visible width",
     },
     {
@@ -113,8 +102,7 @@ const productsData = {
       name: "MS25",
       description:
         "PREMIUM SLIM sliding system with sleek design for large transparent surfaces and enhanced interlocking",
-      image:
-        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms25outer.jpg",
       specs: "Max weight: 300kg • Glass: 5-30mm • Height up to 4000mm",
     },
   ],
@@ -124,8 +112,7 @@ const productsData = {
       name: "MS16 Minimal",
       description:
         "ULTRA SLIM insulated sliding system with concealed frame and optimal panoramic views",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms16-minimal outer.jpg",
       specs:
         "Max weight: 300kg • Glass: 5-24mm • Ultra slim 20mm visible width",
     },
@@ -134,8 +121,7 @@ const productsData = {
       name: "MS18 Panoramic Sliding Door",
       description:
         "PREMIUM SLIM panoramic sliding system with ultra-large dimensions and heavy-duty performance",
-      image:
-        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms18-panoramic-sliding-door OUTER.jpg",
       specs: "Max weight: 600kg • Glass: 5-30mm • Large span capability",
     },
     {
@@ -143,8 +129,7 @@ const productsData = {
       name: "MS22 Panoramic",
       description:
         "PREMIUM MINIMAL PANORAMIC sliding system with narrowest visible profile for large transparent surfaces",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms22-panoramicOuter.jpg",
       specs: "Max weight: 300kg • Glass: 5-34mm • 29mm visible width",
     },
     {
@@ -152,8 +137,7 @@ const productsData = {
       name: "MS30 Slim Heavy-Duty Lift and Slide",
       description:
         "Heavy-duty lift and slide system with adjustable ventilation and superior sealing performance",
-      image:
-        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/ms30-slim-heavy-duty-lift-and-slide outer.jpg",
       specs:
         "Max weight: 300/400/600kg • Glass: 5-45mm • Lift and slide technology",
     },
@@ -164,8 +148,7 @@ const productsData = {
       name: "MCE28 Economy Casement",
       description:
         "Economy casement system for basic residential applications with outward opening functionality",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/mce28 outer.jpg",
       specs: "Max weight: 60kg • Glass: 4-8mm • Outward opening",
     },
     {
@@ -173,8 +156,7 @@ const productsData = {
       name: "MCE92 (Economy 3in1 Glass, Grill & Mesh)",
       description:
         "Economy 3-in-1 casement system with integrated glass, security grill, and mosquito mesh",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/mce92 outer.jpg",
       specs: "Max weight: 60kg • Glass: 4-8mm • 3-in-1 system • Triple gasket",
     },
   ],
@@ -184,8 +166,7 @@ const productsData = {
       name: "MC45",
       description:
         "Premium non-insulated casement system with triple gaskets for tropical climate performance",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/mc45 outer.jpg",
       specs: "Max weight: 150kg • Glass: 5-35mm • Triple gasket system",
     },
     {
@@ -193,8 +174,7 @@ const productsData = {
       name: "MC105 (3in1 Glass, Grill & Mesh)",
       description:
         "Premium 3-in-1 casement system with integrated glass, security grill, and mosquito mesh",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/mc105 outer.jpg",
       specs:
         "Max weight: 150kg • Glass: 5-35mm • 3-in-1 system • Deep 105mm frame",
     },
@@ -203,8 +183,7 @@ const productsData = {
       name: "MD45",
       description:
         "Premium casement door system with enhanced performance and durability",
-      image:
-        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/md45 outer.jpg",
       specs: "Door system • Premium performance • Enhanced durability",
     },
   ],
@@ -214,8 +193,7 @@ const productsData = {
       name: "MSFD50",
       description:
         "Sliding folding system for large openings with high insulation and comfort",
-      image:
-        "https://images.unsplash.com/photo-1628592102751-ba83b0314276?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/msfd50 outter.jpg",
       specs: "Max weight: 120kg • Glass: 6-30mm • Multiple folding options",
     },
     {
@@ -223,8 +201,7 @@ const productsData = {
       name: "MSFD58 Premium Folding Door",
       description:
         "Premium folding door system with enhanced performance and aesthetics",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/msfd58-premium-folding-door outer.jpg",
       specs: "Premium folding • Enhanced performance • Large openings",
     },
   ],
@@ -234,8 +211,7 @@ const productsData = {
       name: "MSTH75 Sliding",
       description:
         "Thermal break sliding system with superior insulation properties",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/Products/MSTH75  OUTER.jpg",
       specs: "Thermal break • Superior insulation • Energy efficient",
     },
     {
@@ -243,8 +219,7 @@ const productsData = {
       name: "150 Panoramic Sliding Doors (Imported Hybrid System)",
       description:
         "High-performance panoramic sliding doors with imported hybrid technology",
-      image:
-        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/panoramic-sliding-door outer.jpg",
       specs: "Imported hybrid system • Panoramic view • Premium performance",
     },
     {
@@ -252,8 +227,7 @@ const productsData = {
       name: "MSTH35 Slim Sliding",
       description:
         "Slim thermal break sliding system for energy-efficient applications",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/mcth50-c555asement-windows outer.jpg",
       specs: "Slim profile • Thermal break • Energy efficient",
     },
   ],
@@ -263,8 +237,7 @@ const productsData = {
       name: "MCTH50 Casement Windows",
       description:
         "Thermal break casement windows with superior insulation properties",
-      image:
-        "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/MCTH50 Casement Windows outer.jpg",
       specs: "Thermal break • Superior insulation • Window system",
     },
     {
@@ -272,8 +245,7 @@ const productsData = {
       name: "MDTH50 Casement Doors",
       description:
         "Thermal break casement doors for inward and outward opening applications",
-      image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+      image: "/products/mdth50-casement-doors  outer.jpg",
       specs: "Thermal break • Door system • Inward/outward opening",
     },
   ],
@@ -290,12 +262,12 @@ export default function ProductsListPage() {
 
   if (!products || products.length === 0) {
     return (
-      <div className="min-h-screen bg-neutral-50 flex items-center justify-center">
+      <div className="min-h-screen bg-[#0F172B] flex items-center justify-center">
         <div className="text-center">
-          <h1 className="text-2xl font-bold text-neutral-700 mb-4">
+          <h1 className="text-2xl font-bold text-white mb-4">
             Products Not Found
           </h1>
-          <p className="text-neutral-500 mb-6">
+          <p className="text-gray-300 mb-6">
             The requested product category could not be found.
           </p>
           <Link
@@ -310,28 +282,31 @@ export default function ProductsListPage() {
   }
 
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen bg-[#0F172B]">
       {/* Breadcrumb */}
-      <div className="bg-white border-b">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4" style={{
-    marginTop: "5.25rem"  // 100px ÷ 16px = 6.25rem
-}}>
+      <div className="bg-[#0F172B] border-b border-gray-700">
+        <div
+          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4"
+          style={{
+            marginTop: "5.25rem", // 100px ÷ 16px = 6.25rem
+          }}
+        >
           <nav className="flex space-x-2 text-sm">
             <Link
               href="/products"
-              className="text-amber-600 hover:text-amber-700"
+              className="text-amber-400 hover:text-amber-300"
             >
               Products
             </Link>
-            <span className="text-neutral-400">/</span>
+            <span className="text-gray-500">/</span>
             <Link
               href={`/products/${category}`}
-              className="text-amber-600 hover:text-amber-700 capitalize"
+              className="text-amber-400 hover:text-amber-300 capitalize"
             >
               {category?.replace(/-/g, " ")}
             </Link>
-            <span className="text-neutral-400">/</span>
-            <span className="text-neutral-600 capitalize">
+            <span className="text-gray-500">/</span>
+            <span className="text-gray-300 capitalize">
               {subcategory?.replace(/-/g, " ")}
             </span>
           </nav>
@@ -339,12 +314,12 @@ export default function ProductsListPage() {
       </div>
 
       {/* Header */}
-      <div className="bg-gradient-to-r from-amber-50 to-amber-100 py-12">
+      <div className="bg-gradient-to-r from-amber-900 to-amber-700 py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-3xl md:text-4xl font-bold text-amber-900 mb-2 capitalize">
+          <h1 className="text-3xl md:text-4xl font-bold text-amber-100 mb-2 capitalize">
             {subcategory?.replace(/-/g, " ")}
           </h1>
-          <p className="text-amber-700">
+          <p className="text-amber-200">
             Select a specific product for detailed information
           </p>
         </div>
@@ -358,9 +333,9 @@ export default function ProductsListPage() {
               <Link
                 key={idx}
                 href={`/products/${category}/${subcategory}/${product.id}`}
-                className="bg-white rounded-2xl shadow-lg overflow-hidden border border-neutral-200 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group"
+                className="bg-gray-800 rounded-2xl shadow-lg overflow-hidden border border-gray-700 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group"
               >
-                <div className="h-48 bg-neutral-200 overflow-hidden">
+                <div className="h-48 bg-gray-700 overflow-hidden">
                   <Image
                     src={product.image}
                     alt={product.name}
@@ -370,19 +345,19 @@ export default function ProductsListPage() {
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="text-2xl font-bold text-amber-600 mb-3">
+                  <h3 className="text-2xl font-bold text-amber-400 mb-3">
                     {product.name}
                   </h3>
-                  <p className="text-neutral-700 text-sm leading-relaxed mb-4">
+                  <p className="text-gray-300 text-sm leading-relaxed mb-4">
                     {product.description}
                   </p>
-                  <p className="text-xs text-neutral-500 italic mb-4">
+                  <p className="text-xs text-gray-400 italic mb-4">
                     {product.specs}
                   </p>
                   <div className="flex justify-end">
-                    <div className="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center">
+                    <div className="w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center">
                       <svg
-                        className="w-4 h-4 text-amber-600"
+                        className="w-4 h-4 text-white"
                         fill="none"
                         stroke="currentColor"
                         viewBox="0 0 24 24"
