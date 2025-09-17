@@ -80,7 +80,7 @@ const subcategoriesData = {
       products: ["MSFD50", "MSFD58 Premium Folding Door"],
     },
   ],
-  "thermal-brake-system": [
+  "thermal-break-system": [
     {
       id: "thermal-sliding",
       name: "Thermal Sliding Systems",

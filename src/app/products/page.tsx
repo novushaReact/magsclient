@@ -11,31 +11,39 @@ const mainProducts = [
   {
     id: "sliding-windows-and-doors",
     name: "Sliding Windows and Doors",
-    description: "Premium aluminum sliding systems offering smooth operation, maximum natural light, and seamless indoor-outdoor living experiences.",
-    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200&auto=format&fit=crop",
-    subcategories: 4
+    description:
+      "Premium aluminum sliding systems offering smooth operation, maximum natural light, and seamless indoor-outdoor living experiences.",
+    image:
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200&auto=format&fit=crop",
+    subcategories: 4,
   },
   {
     id: "casement-windows-and-doors",
     name: "Casement Windows and Doors",
-    description: "Side-hinged windows and doors providing excellent ventilation, security, and energy efficiency with superior sealing performance.",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
-    subcategories: 5
+    description:
+      "Side-hinged windows and doors providing excellent ventilation, security, and energy efficiency with superior sealing performance.",
+    image:
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+    subcategories: 5,
   },
   {
     id: "sliding-folding",
     name: "Sliding Folding",
-    description: "Wide-opening bi-fold door systems that create expansive openings, perfect for connecting interior spaces with outdoor areas.",
-    image: "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
-    subcategories: 2
+    description:
+      "Wide-opening bi-fold door systems that create expansive openings, perfect for connecting interior spaces with outdoor areas.",
+    image:
+      "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
+    subcategories: 2,
   },
   {
-    id: "thermal-brake-system",
-    name: "Thermal Brake System",
-    description: "Advanced thermal break technology providing superior insulation, energy efficiency, and noise reduction for modern buildings.",
-    image: "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
-    subcategories: 5
-  }
+    id: "thermal-break-system",
+    name: "Thermal Break System",
+    description:
+      "Advanced thermal break technology providing superior insulation, energy efficiency, and noise reduction for modern buildings.",
+    image:
+      "https://images.unsplash.com/photo-1628744404730-5e143358539b?q=80&w=1200&auto=format&fit=crop",
+    subcategories: 5,
+  },
 ];
 
 export default function ProductsPage() {
@@ -44,7 +52,7 @@ export default function ProductsPage() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       const cards = gsap.utils.toArray(".product-card");
-      
+
       cards.forEach((card: any, i) => {
         gsap.fromTo(
           card,
@@ -69,7 +77,7 @@ export default function ProductsPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-neutral-50 " >
+    <div className="min-h-screen bg-neutral-50 ">
       {/* Hero Section */}
       <div className="bg-gradient-to-r from-amber-50 to-amber-100 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -77,7 +85,8 @@ export default function ProductsPage() {
             Our Products
           </h1>
           <p className="text-lg text-amber-700 max-w-3xl mx-auto">
-            Premium aluminum glazing systems engineered for performance, aesthetics, and durability
+            Premium aluminum glazing systems engineered for performance,
+            aesthetics, and durability
           </p>
         </div>
       </div>
@@ -113,8 +122,18 @@ export default function ProductsPage() {
                       {product.subcategories} Categories
                     </span>
                     <div className="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center">
-                      <svg className="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                      <svg
+                        className="w-4 h-4 text-amber-600"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M9 5l7 7-7 7"
+                        />
                       </svg>
                     </div>
                   </div>

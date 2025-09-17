@@ -116,7 +116,7 @@ export default function Footer() {
               {[
                 "Sliding Windows and Doors",
                 "Casement Windows and Doors",
-                "Thermal Brake System",
+                "Thermal Break System",
                 "Sliding Folding",
                 "Façade",
                 "Aluminum Railing",

@@ -211,11 +211,11 @@ export default function Navbar() {
                 Sliding Folding
               </Link>
               <Link
-                href="/products/thermal-brake-system"
+                href="/products/thermal-break-system"
                 className="block w-full text-left px-4 py-2 hover:bg-amber-50 hover:text-amber-600 transition-colors duration-300 text-gray-700"
                 onClick={() => setIsDesktopDropdownOpen(false)}
               >
-                Thermal Brake System
+                Thermal Break System
               </Link>
             </div>
           </div>

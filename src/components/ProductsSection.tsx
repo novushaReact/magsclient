@@ -38,7 +38,7 @@ const products = [
   },
   {
     id: 4,
-    name: "Thermal Brake System",
+    name: "Thermal Break System",
     description:
       "Advanced thermal break technology providing superior insulation, energy efficiency, and noise reduction for modern buildings.",
     specs: "Thermally broken • U-value ≤ 1.4 • Sound reduction 42dB",

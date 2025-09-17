@@ -1056,7 +1056,7 @@ const productData = {
     name: "150 Panoramic Sliding Doors",
     fullName: "MAGS 150 PANORAMIC SLIDING DOORS (Imported Hybrid System)",
     description:
-      "MAGS 150 PANORAMIC SLIDING DOORS is an advanced thermal brake system featuring imported hybrid technology. The visible surface of the vertical door frame is only 25mm, creating an ultra-minimal aesthetic. This premium system features double rows of customized stainless steel pulleys, with the load-bearing capacity of a single fan reaching up to 1500kg. The micro-slit lower track design provides superior drainage performance. This high-performance panoramic sliding system combines cutting-edge engineering with thermal break technology for ultimate energy efficiency and structural integrity.",
+      "MAGS 150 PANORAMIC SLIDING DOORS is an advanced thermal break system featuring imported hybrid technology. The visible surface of the vertical door frame is only 25mm, creating an ultra-minimal aesthetic. This premium system features double rows of customized stainless steel pulleys, with the load-bearing capacity of a single fan reaching up to 1500kg. The micro-slit lower track design provides superior drainage performance. This high-performance panoramic sliding system combines cutting-edge engineering with thermal break technology for ultimate energy efficiency and structural integrity.",
     images: [
       "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=1200&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
